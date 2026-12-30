@@ -335,7 +335,7 @@ export default function App() {
           <a
             href="#topo"
             className="focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00E5FF] rounded-lg"
-            aria-label="MBRF - Gestão de jornada"
+            aria-label="TecSoluções - Gestão de jornada"
           >
             <TecLogo />
           </a>
